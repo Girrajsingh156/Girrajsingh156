@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Waving Gradient-->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F172A,80:1E293B,100:00D2FF&height=230&section=header&text=Girraj%20Singh&fontSize=56&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&font=Outfit&desc=Principal%20Azure%20Landing%20Zone%20%7C%20DevSecOps%20%7C%20Migration%20%26%20FinOps%20Architecture&descAlignY=62&descSize=16&descColor=A78BFA" width="100%" alt="Girraj Singh Banner" />
+<!-- Animated Waving Gradient -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F172A,80:1E293B,100:00D2FF&height=200&section=header&text=Girraj%20Singh&fontSize=56&fontColor=FFFFFF&fontAlignY=42&animation=twinkling&font=Outfit" width="100%" alt="Girraj Singh" />
 
 <br/>
 
@@ -287,7 +287,7 @@ flowchart LR
 
 <br/>
 
-<!-- Animated Waving Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F172A,100:00D2FF&height=110&section=footer" width="100%" alt="Footer Banner"/>
+<!-- Animated Waving Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F172A,100:00D2FF&height=110&section=footer" width="100%" alt="" />
 
 </div>
